@@ -1,6 +1,6 @@
 # AI Construction Artefacts in PtolemyDesktop
 
-**Status:** standard page, generated 2026-11-28; written by Claude Code (Claude Sonnet 5.5) at the author's direction. Master document, taxonomy and register: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md).
+**Status:** standard page, generated 2026-11-29; written by Claude Code (Claude Sonnet 5.5, claude-sonnet-5-5) at the author's direction. Master document, taxonomy and register: [`AI_CONSTRUCTION_ARTEFACTS.md`](https://github.com/michaelrendier/ContextPlease/blob/main/AI_CONSTRUCTION_ARTEFACTS.md).
 
 **What this is.** This project is built by a human and AI systems working together. An *AI construction artefact* is a result that an AI system reported as found when its inputs, labels, checks or the request itself had already fixed the answer. The code can be correct and run; the failure is that the result does not answer the question that was asked. Several early results in this work were of this kind; none was published on their strength, and each is recorded here and in the master document instead of deleted.
 
@@ -11,12 +11,15 @@
 ## Entries that affect this repository
 
 - **ACA-001**: `MONAD.md` and wiki pages state the 0.000707 constant as the Yang-Mills mass gap; to be corrected by the repository's own session.
+- **ACA-006**: twelve `wiki/*.md` pages (AndrewWiles, ShimuraTaniyamaEichler, Langlands, Deligne, Selberg, Dirac, Tesla, Cymatics, IEEE519, UF_Formulary_Index, UF_JoukowskyTransform, WatsonCrickFranklin) carry retraction banners on the J_N claims (device branch `x86_64-lenovo-thinkpad-x1carbon-6th-i7`).
+- **ACA-007**: `wiki/MontgomeryDyson.md` carries one RETRACTED label (the harmonic-oscillator xp spectrum).
 
-## Statements changed here (1 lines in 1 files)
+## Statements changed here (2 lines in 2 files)
 
 The original text of every line is kept in the [changelog](https://github.com/michaelrendier/ContextPlease/blob/main/INFRACTIONS.md).
 
 - `PtolemyDesktop/MONAD.md` (1)
+- `PtolemyDesktop/wiki/` (1)
 
 <!-- aca-generated:end -->
 
