@@ -1,5 +1,7 @@
 # Atle Selberg
 
+> **Retraction banner (2026-11-29, ACA-006).** Statements below that the J_N boundary r = 1 is *fixed*, that J_N is an involution, or that J_N *is* Wiles' T_transform / the critical line are retracted as stated: J_N(z) = i/z̄ has order 4 and no fixed point (the unit circle is invariant, rotated by a quarter turn), and no code relates J_N to Wiles or to Re(s) = ½. Computed: `ValaQuenta/tests/test_inversion.py`; record: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md` (ACA-006) and `ContextPlease/INFRACTIONS.md`. The text below is kept as written.
+
 **Born:** 14 June 1917, Langesund, Norway  
 **Died:** 6 August 2007, Princeton, New Jersey  
 **Fields:** Analytic number theory, spectral theory, automorphic forms, hyperbolic geometry  

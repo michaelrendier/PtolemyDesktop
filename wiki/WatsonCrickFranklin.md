@@ -1,5 +1,7 @@
 # Watson, Crick & Franklin
 
+> **Retraction banner (2026-11-29, ACA-006).** Statements below that the J_N boundary r = 1 is *fixed*, that J_N is an involution, or that J_N *is* Wiles' T_transform / the critical line are retracted as stated: J_N(z) = i/z̄ has order 4 and no fixed point (the unit circle is invariant, rotated by a quarter turn), and no code relates J_N to Wiles or to Re(s) = ½. Computed: `ValaQuenta/tests/test_inversion.py`; record: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md` (ACA-006) and `ContextPlease/INFRACTIONS.md`. The text below is kept as written.
+
 **James Watson:** Born 6 April 1928, Chicago, Illinois  
 **Francis Crick:** 8 June 1916, Northampton – 28 July 2004, San Diego  
 **Rosalind Franklin:** 25 July 1920, Notting Hill, London – 16 April 1958, London  

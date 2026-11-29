@@ -1,5 +1,7 @@
 # Cymatics
 
+> **Retraction banner (2026-11-29, ACA-006).** Statements below that the J_N boundary r = 1 is *fixed*, that J_N is an involution, or that J_N *is* Wiles' T_transform / the critical line are retracted as stated: J_N(z) = i/z̄ has order 4 and no fixed point (the unit circle is invariant, rotated by a quarter turn), and no code relates J_N to Wiles or to Re(s) = ½. Computed: `ValaQuenta/tests/test_inversion.py`; record: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md` (ACA-006) and `ContextPlease/INFRACTIONS.md`. The text below is kept as written.
+
 **Field:** Acoustic physics, standing wave geometry, modal analysis  
 **Key figures:** Ernst Chladni (1787), Michael Faraday (1831), Nigel Stanford (2014)  
 **Position in Ptolemy:** Cymatics provides the physical demonstration of the node-line theorem central to Step 5 of the RH proof. Chladni's node patterns on vibrating plates, Faraday's standing wave cells in liquid, and Stanford's high-frequency visualizations are all physical instantiations of the same mathematics: the fundamental mode of a bounded resonant system has exactly one node line, and that node line is the geometric constraint that forces the Riemann zeros onto Re(s)=½.

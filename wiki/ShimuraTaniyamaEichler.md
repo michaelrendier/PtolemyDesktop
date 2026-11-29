@@ -1,5 +1,7 @@
 # Shimura, Taniyama & Eichler
 
+> **Retraction banner (2026-11-29, ACA-006).** Statements below that the J_N boundary r = 1 is *fixed*, that J_N is an involution, or that J_N *is* Wiles' T_transform / the critical line are retracted as stated: J_N(z) = i/z̄ has order 4 and no fixed point (the unit circle is invariant, rotated by a quarter turn), and no code relates J_N to Wiles or to Re(s) = ½. Computed: `ValaQuenta/tests/test_inversion.py`; record: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md` (ACA-006) and `ContextPlease/INFRACTIONS.md`. The text below is kept as written.
+
 **Yutaka Taniyama:** 12 November 1927 – 17 November 1958, Tokyo, Japan  
 **Goro Shimura:** 23 February 1930 – 3 May 2019, Princeton, New Jersey  
 **Martin Eichler:** 29 March 1912 – 7 October 1992, Mendrisio, Switzerland  

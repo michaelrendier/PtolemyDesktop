@@ -1,5 +1,7 @@
 # Andrew Wiles
 
+> **Retraction banner (2026-11-29, ACA-006).** Statements below that the J_N boundary r = 1 is *fixed*, that J_N is an involution, or that J_N *is* Wiles' T_transform / the critical line are retracted as stated: J_N(z) = i/z̄ has order 4 and no fixed point (the unit circle is invariant, rotated by a quarter turn), and no code relates J_N to Wiles or to Re(s) = ½. Computed: `ValaQuenta/tests/test_inversion.py`; record: `ContextPlease/AI_CONSTRUCTION_ARTEFACTS.md` (ACA-006) and `ContextPlease/INFRACTIONS.md`. The text below is kept as written.
+
 **Born:** 11 April 1953, Cambridge, England  
 **Fields:** Number theory, algebraic geometry, modular forms, elliptic curves  
 **Position in Ptolemy:** Wiles proved the Modularity Theorem in 1995. In SMMIP, this proof **is** the T_transform — the isomorphism between elliptic curves (r>1, GR, inertia) and modular forms (r<1, QM, entropy) across the J_N fixed boundary r=1. Open Problem 3 is CLOSED. OP-3 RESOLVED: Wiles 1995.
