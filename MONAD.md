@@ -263,7 +263,7 @@ L_GROUND    = -1.888     # Monad rest energy (ESTABLISHED, engine-verified)
 ALPHA_PI    = 1/137.036  # fine structure floor
 OMEGA_H     = e^π        # Hagedorn ceiling — evolution depth limit
 PHI         = 1.618034   # golden ratio — self-reference fixed point
-GAP         = 0.00070    # OPEN 2 — Yang-Mills mass gap / J^μ cascade regulator
+GAP         = 0.00070   # onset residue Δ of d* (rounding), an assigned constant; NOT a mass gap (ACA-001)
                          # Appears in: A coupling denominator, _j_mu() clamp
                          # Deriving this closes OPEN 2 and makes the regulator exact
 ```
