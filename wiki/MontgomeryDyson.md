@@ -78,7 +78,7 @@ The SMMIP framework proposes that $\hat{H}_{RB}$ — the Inductive Self-Adjoint 
 
 ValaQuenta's berry_keating module provides the computational framework for verifying this:
 - `D_STAR_SPEC = 0.24600` — the spectral fixed point
-- `h_nn_eigenvalues()` — harmonic oscillator eigenvalue approximation
+- `h_nn_eigenvalues()` — harmonic oscillator eigenvalue approximation (RETRACTED 2026-11-29, ACA-007: the xp operator has a continuous spectrum, not this ladder; see `ValaQuenta/wiki/berry_keating.md`)
 - `rg_flow()` — running coupling flow for the spectral parameter
 
 Full GUE verification requires running the eigenvalue spacing computation against the known zeta zero database — a pending ValaQuenta computation.
