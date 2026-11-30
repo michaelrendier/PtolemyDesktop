@@ -87,7 +87,7 @@ result = verify({'theta': 1.5708, 'r': 1.0})  # theta = π/2
 # result['equatorial_node'] = 'θ = π/2 ↔ Re(s) = ½'
 ```
 
-The computation is backed by `Engines/ValaQuenta/modules/spherical/maths.py`.
+The computation is backed by `Engines/ValaQuenta/engines/physics/spherical/maths.py`.
 
 **Note:** The Tesla *face* in Ptolemy (`Tesla/`) is a separate concern — inter-device communications, sensor streams, and networking. This page describes Tesla the physicist and his contribution to the SMMIP standing wave argument.
 

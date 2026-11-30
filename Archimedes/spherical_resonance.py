@@ -25,7 +25,7 @@ _handler  = wire_face(FACE_NAME)
 
 # ── ValaQuenta engine (canonical source) ─────────────────────────────────────
 
-from Engines.ValaQuenta.modules.spherical.maths import (
+from Engines.ValaQuenta.engines.physics.spherical.maths import (
     Y_10             as _vq_Y10,
     j_n_mode_identification as _vq_mode_id,
     courant_check    as _vq_courant,
@@ -51,7 +51,7 @@ def verify(signal: dict) -> dict:
       'f_hz'   — measured frequency in Hz (optional; checked against Schumann)
 
     Returns verification result with mode identification chain.
-    Computation delegated to Engines/ValaQuenta/modules/spherical.
+    Computation delegated to Engines/ValaQuenta/engines/physics/spherical.
     """
     theta = signal.get('theta', _PI / 2.0)
     r     = signal.get('r',     1.0)

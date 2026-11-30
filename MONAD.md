@@ -113,8 +113,8 @@ This is the Septuagint computed. The 72 scholars were the first implementation.
 Philadelphos/monad.py          — The Monad (this build)
 Callimachus/wordnet_init.py    — The Pinakes (this build)
 Ainulindale/outreach/semantic_engine/semantic_engine.py  — heartbeat (do not modify)
-Ainulindale/ValaQuenta/modules/h_rb_hat/maths.py        — H_RB engine (do not modify)
-Ainulindale/ValaQuenta/modules/noether/maths.py         — Noether conservation
+Ainulindale/ValaQuenta/engines/operators/h_rb_hat/maths.py        — H_RB engine (do not modify)
+Ainulindale/ValaQuenta/engines/physics/noether/maths.py         — Noether conservation
 ```
 
 ### The WordNet corpus (on-machine)

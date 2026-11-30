@@ -11,7 +11,7 @@ Cody's own description, verbatim: "M is 0..the letter cipher is the number
 of steps away from this...either 12 on one side and 13 on the other. moving
 towards a is 'negative' and moving towards z is 'positive'...and then the
 step count...never greater than 13." Designed BEFORE the `add_scale_sign`
-engine (`ValaQuenta/modules/add_scale_sign/`) existed, but is exactly one
+engine (`ValaQuenta/engines/foundations/add_scale_sign/`) existed, but is exactly one
 ASS element applied to the constant 1 -- not an analogy, an exact fit,
 confirmed below.
 
@@ -86,8 +86,8 @@ from typing import Dict, List, Tuple
 _THEPLACE = Path(__file__).resolve().parents[3]
 if str(_THEPLACE) not in sys.path:
     sys.path.insert(0, str(_THEPLACE))
-from ValaQuenta.modules.add_scale_sign.maths import ASS  # noqa: E402
-from ValaQuenta.modules.hyperwebster.maths import US_KEYBOARD_CHARS  # noqa: E402
+from ValaQuenta.engines.foundations.add_scale_sign.maths import ASS  # noqa: E402
+from ValaQuenta.engines.language_and_semantics.hyperwebster.maths import US_KEYBOARD_CHARS  # noqa: E402
 
 ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 LOWER = ALPHABET.lower()

@@ -160,9 +160,9 @@ Observation: Fourier decomposition of the 3D complex Riemann zeta field produces
 | `smnnip_derivation_pure.py` | Pharos/smip_engine_pharos.py |
 | `smnnip_lagrangian_pure.py` | Philadelphos/smip_engine_philadelphos.py |
 | `noether_engine/` | Archimedes FractalRenderer (NoetherField) |
-| `ValaQuenta/modules/inversion/` | InversionGeometry.py (Maths tier D3) |
-| `ValaQuenta/modules/berry_keating/` | BerryKeating.py (Maths tier D4) |
-| `ValaQuenta/modules/spherical/` | SphericalHarmonics.py (Maths tier D1) |
+| `ValaQuenta/engines/operators/inversion/` | InversionGeometry.py (Maths tier D3) |
+| `ValaQuenta/engines/riemann_and_primes/berry_keating/` | BerryKeating.py (Maths tier D4) |
+| `ValaQuenta/engines/physics/spherical/` | SphericalHarmonics.py (Maths tier D1) |
 
 ---
 

@@ -165,14 +165,14 @@ $\hat{H}_{RB}$ is implemented in the Ainulindale derivation engine as two ValaQu
 
 | Module | File | Equations |
 |---|---|---|
-| `h_rb_hat` | `ValaQuenta/modules/h_rb_hat/` | 12 — full evaluation, self-adjoint demo, σ phase diagram, all 7 facets, dark matter halo |
-| `clay_millennium` | `ValaQuenta/modules/clay_millennium/` | 8 — all 7 Clay problems + summary |
+| `h_rb_hat` | `ValaQuenta/engines/operators/h_rb_hat/` | 12 — full evaluation, self-adjoint demo, σ phase diagram, all 7 facets, dark matter halo |
+| `clay_millennium` | `ValaQuenta/engines/riemann_and_primes/clay_millennium/` | 8 — all 7 Clay problems + summary |
 
 To run from the Ainulindale engine:
 
 ```python
-from ValaQuenta.modules.h_rb_hat.tools import HRBHatModule
-from ValaQuenta.modules.clay_millennium.tools import ClayMillenniumModule
+from ValaQuenta.engines.operators.h_rb_hat.tools import HRBHatModule
+from ValaQuenta.engines.riemann_and_primes.clay_millennium.tools import ClayMillenniumModule
 from ValaQuenta.engine.registry import ModuleRegistry
 
 reg = ModuleRegistry()

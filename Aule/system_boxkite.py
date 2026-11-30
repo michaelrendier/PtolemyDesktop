@@ -6,7 +6,7 @@ Aule's System Monitor Boxkite — "Method 2: Collapsible System Monitor"
 built for real, not stubbed.
 
 Live system state, embedded as a 16-vector, read through the box-kite
-machinery already built in ValaQuenta/modules/box_kite/maths.py — no new
+machinery already built in ValaQuenta/engines/sedenion_algebra/box_kite/maths.py — no new
 maths, this file is wiring plus one honest new design choice (how to turn
 raw telemetry into a sedenion) that the paper stub flagged as the actual
 open work.
@@ -56,12 +56,12 @@ import psutil
 # ── reuse the existing box-kite engine, don't reinvent it ──────────────────
 # box_kite/__init__.py does `from .tools import ...`, which relative-imports
 # `...engine.registry` -- that requires ValaQuenta itself to be the package
-# root (ThePlace on sys.path, imported as "ValaQuenta.modules.box_kite..."),
+# root (ThePlace on sys.path, imported as "ValaQuenta.engines.sedenion_algebra.box_kite..."),
 # not ValaQuenta's own contents flattened onto sys.path.
 _THEPLACE = Path(__file__).resolve().parents[2]
 if str(_THEPLACE) not in sys.path:
     sys.path.insert(0, str(_THEPLACE))
-from ValaQuenta.modules.box_kite import maths as box_kite  # noqa: E402
+from ValaQuenta.engines.sedenion_algebra.box_kite import maths as box_kite  # noqa: E402
 
 # ── defensive Aule import — silent no-op if Aule isn't running ─────────────
 try:
