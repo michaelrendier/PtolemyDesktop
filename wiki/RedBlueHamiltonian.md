@@ -203,3 +203,27 @@ rh = reg.run('clay_millennium.riemann_hypothesis', {})
 - [[HyperWebster]] — words as primes; primes as irreducible distinctions
 - [[LagrangeLaplace]] — the Lagrangian $\mathcal{L}_R$ and $\mathcal{L}_B$
 - [[WilliamHamilton]] — Hamiltonian mechanics; the operator formalism
+
+## The scalar output over σ, 0 to 1,000,000 (added 2026-12-02; nothing above changed)
+
+`maths.sigma_rb_evaluate` at (x, p, g₂, g₃) = (1, 1, 1, 0) returns (3061/1200)·Σ_p p^(−σ): the σ-dependence of the scalar output is entirely the prime sum (tests S1–S9, `ValaQuenta/Testing/test_h_rb_hat_scale.py`). A summary (full table, graph, constants object and the F = ma derivation: `Ainulindale/wiki/150_the_scalar_output_of_h_rb_hat_and_the_irrational_constants.md`):
+
+| σ | output, N = 20 | N = 100,000 | exact (σ > 1) |
+|---|---|---|---|
+| 0 | 51.0167 | 255083.0 | diverges |
+| 0.5 | 12.7277 | 501.117 | diverges |
+| 1 | 4.44576 | 7.41309 | diverges |
+| 2 | 1.14712 | 1.15361 | 1.15361 |
+| 5 | 0.0912051 | 0.0912051 | 0.0912051 |
+| 10 | 0.00253452 | 0.00253452 | 0.00253452 |
+| 100 | 2.01225e-30 | 2.01225e-30 | 2.01225e-30 |
+| 1000 | 2.3806e-301 | 2.3806e-301 | 2.3806e-301 |
+| 10000 | 1.27857e-3010 | 1.27857e-3010 | 1.27857e-3010 |
+| 100000 | 2.55338e-30103 | 2.55338e-30103 | 2.55338e-30103 |
+| 1e+06 | 2.57643e-301030 | 2.57643e-301030 | 2.57643e-301030 |
+
+* The sum converges only for σ > 1 (exact limit: the prime zeta function); at σ ≤ 1 it diverges with N (σ = 1 like ln ln N); **σ = ½ is not special in the scalar evaluation**: the module's `balance` / `on_critical_line` depend on (x, p), not σ (anomaly, S2).
+* −ln(output)/σ → ln 2 as σ → ∞: the p = 2 term is the ground state of the prime sum.
+* F = ma: the facet energy H = G(xπ + π²/2 + ℘(x)), G = p^(−σ), has the Hamilton flow x″ = G²(x − ℘′(x)): Newton's law with m = 1 at clock rate G; the blue term alone gives −℘′ (S5, S5b). It is derived from the energy, not a factor of it.
+* On the real axis the sedenion scalar object is C = α e₀, Ĥ_RB = Ĥ_BR = α I and J_red + J_blue = 0 (lift B, S6).
+* The log-primes ln p are the independent unit axes (integer exponent coordinates) of the terms p^(−σ) = e^(−σ ln p) (S8); among 20 listed constants only √5 = 2φ − 1, ln 10 = ln 2 + ln 5 and (multiplicatively) d* = Ω/ln 10 are relations (S7).
