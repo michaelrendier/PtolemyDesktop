@@ -761,6 +761,7 @@ PSizePolicy       = QSizePolicy
 PMenu             = QMenu          # plain menu with code-built actions (PContextMenu parses menu files)
 PSystemTrayIcon   = QSystemTrayIcon
 PApplication      = QApplication
+PPlainMenuBar     = QMenuBar        # code-built menu bar (PMenuBar reads a .menu file)
 
 
 # ══════════════════════════════════════════════════════════════════════════════
