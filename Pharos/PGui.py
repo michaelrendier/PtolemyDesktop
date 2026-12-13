@@ -742,6 +742,26 @@ PFrame           = QFrame
 PFileDialog      = QFileDialog
 PMessageBox      = QMessageBox
 
+# --- added for the PTorrent linux-pyqt6 face (2026-12-12): list/table/tree views, progress, stacked pages, plain menus ---
+from PyQt6.QtWidgets import (QProgressBar, QTableWidgetItem, QHeaderView, QAbstractItemView, QTreeWidget,
+                             QTreeWidgetItem, QStackedWidget, QListWidgetItem, QTextBrowser, QToolButton,
+                             QSizePolicy, QSystemTrayIcon)
+
+PProgressBar      = QProgressBar
+PTableWidgetItem  = QTableWidgetItem
+PHeaderView       = QHeaderView
+PAbstractItemView = QAbstractItemView
+PTreeWidget       = QTreeWidget
+PTreeWidgetItem   = QTreeWidgetItem
+PStackedWidget    = QStackedWidget
+PListWidgetItem   = QListWidgetItem
+PTextBrowser      = QTextBrowser
+PToolButton       = QToolButton
+PSizePolicy       = QSizePolicy
+PMenu             = QMenu          # plain menu with code-built actions (PContextMenu parses menu files)
+PSystemTrayIcon   = QSystemTrayIcon
+PApplication      = QApplication
+
 
 # ══════════════════════════════════════════════════════════════════════════════
 #  PHAROS MODE OVERRIDES
