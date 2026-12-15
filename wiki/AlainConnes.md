@@ -1,5 +1,8 @@
 # Alain Connes
 
+> **RETRACTED IN PART 2026-12-15 (ACA-027).** The standing-wave chain to Re(s) = 1/2 mentioned here is withdrawn: no zero of zeta enters it, J_N has order 4 and no fixed point, and the Riemann Hypothesis is open. Autopsy, replacement and tests: https://github.com/michaelrendier/ValaQuenta/blob/main/archive/ACA-027_spherical_rh_chain/README.md . The text below is kept as written.
+
+
 **Born:** 1 April 1947, Draguignan, France  
 **Fields:** Non-commutative geometry, operator algebras, mathematical physics, number theory  
 **Awards:** Fields Medal (1982), Crafoord Prize (2001), CNRS Gold Medal (2004)  

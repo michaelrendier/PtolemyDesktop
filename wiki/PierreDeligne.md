@@ -1,5 +1,8 @@
 # Pierre Deligne
 
+> **RETRACTED IN PART 2026-12-15 (ACA-027).** The standing-wave chain to Re(s) = 1/2 mentioned here is withdrawn: no zero of zeta enters it, J_N has order 4 and no fixed point, and the Riemann Hypothesis is open. Autopsy, replacement and tests: https://github.com/michaelrendier/ValaQuenta/blob/main/archive/ACA-027_spherical_rh_chain/README.md . The text below is kept as written.
+
+
 **Born:** 3 October 1944, Etterbeek, Belgium  
 **Fields:** Algebraic geometry, number theory, Hodge theory, category theory  
 **Awards:** Fields Medal (1978), Crafoord Prize (1988), Abel Prize (2013)  
