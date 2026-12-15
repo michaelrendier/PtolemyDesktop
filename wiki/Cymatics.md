@@ -1,5 +1,8 @@
 # Cymatics
 
+> **RETRACTED IN PART 2026-12-15 (ACA-027).** The chain "J_N period 2pi -> l = 1 -> Y_1^0 -> equatorial node -> Re(s) = 1/2 -> all non-trivial zeros of zeta lie on Re(s) = 1/2, QED" is withdrawn: only the sign change of Y_1^0 across the equator is computed; no zero of zeta enters, no map from zeros to the sphere is defined, J_N has order 4 and no fixed point (ACA-006), and the Riemann Hypothesis is open. Autopsy, replacement and tests: https://github.com/michaelrendier/ValaQuenta/blob/main/archive/ACA-027_spherical_rh_chain/README.md . The text below is kept as written.
+
+
 **Field:** Acoustic physics, standing wave geometry, modal analysis  
 **Key figures:** Ernst Chladni (1787), Michael Faraday (1831), Nigel Stanford (2014)  
 **Position in Ptolemy:** Cymatics provides the physical demonstration of the node-line theorem central to Step 5 of the RH proof. Chladni's node patterns on vibrating plates, Faraday's standing wave cells in liquid, and Stanford's high-frequency visualizations are all physical instantiations of the same mathematics: the fundamental mode of a bounded resonant system has exactly one node line, and that node line is the geometric constraint that forces the Riemann zeros onto Re(s)=½.

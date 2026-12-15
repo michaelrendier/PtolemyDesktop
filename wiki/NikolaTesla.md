@@ -1,5 +1,8 @@
 # Nikola Tesla
 
+> **RETRACTED IN PART 2026-12-15 (ACA-027).** The chain "J_N period 2pi -> l = 1 -> Y_1^0 -> equatorial node -> Re(s) = 1/2 -> all non-trivial zeros of zeta lie on Re(s) = 1/2, QED" is withdrawn: only the sign change of Y_1^0 across the equator is computed; no zero of zeta enters, no map from zeros to the sphere is defined, J_N has order 4 and no fixed point (ACA-006), and the Riemann Hypothesis is open. Autopsy, replacement and tests: https://github.com/michaelrendier/ValaQuenta/blob/main/archive/ACA-027_spherical_rh_chain/README.md . The text below is kept as written.
+
+
 **Born:** 10 July 1856, Smiljan, Austrian Empire (modern Croatia)  
 **Died:** 7 January 1943, New York City, USA  
 **Fields:** Electrical engineering, electromagnetic resonance, physics  
